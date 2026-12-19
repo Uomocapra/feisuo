@@ -1,0 +1,47 @@
+{
+ "menu": {
+  "start": 0.5,
+  "len": 96.0,
+  "gain": 1
+ },
+ "gold": {
+  "start": 0.5,
+  "len": 120.000042,
+  "gain": 1
+ },
+ "dusk": {
+  "start": 0.5,
+  "len": 119.999875,
+  "gain": 1
+ },
+ "night": {
+  "start": 0.5,
+  "len": 120.0,
+  "gain": 1
+ },
+ "final": {
+  "start": 0.5,
+  "len": 132.0,
+  "gain": 1,
+  "lead": [
+   0.5,
+   0.491,
+   12.491
+  ]
+ },
+ "end": {
+  "start": 0.0,
+  "len": 0,
+  "gain": 1
+ },
+ "win": {
+  "start": 0.0,
+  "len": 0,
+  "gain": 1
+ },
+ "fail": {
+  "start": 0.0,
+  "len": 0,
+  "gain": 1
+ }
+}

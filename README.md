@@ -17,7 +17,7 @@
 - 地形、航拍、建筑、树：© IGN，[BD ORTHO](https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_BD-ORTHO)、[LiDAR HD](https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_NUAGES-DE-POINTS-LIDAR-HD)、[BD TOPO](https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_BD-TOPO)，[Licence Ouverte 2.0](https://www.data.gouv.fr/pages/legal/licences/etalab-2-0)。远处的地形：SRTM，NASA。
 - 城市模型：© [Métropole de Lyon](https://data.grandlyon.com/)，Maquettes 3D texturées 2018 和 Photomaillage 3D 2023，Licence Ouverte 2.0。
 - 无线电配音：[ElevenLabs](https://elevenlabs.io/)。
-- 配乐是这个游戏原创的，乐器采样来自可自由使用的音色库。
+- 最终对决那首配乐取自一段视频，版权归原作者；其余配乐是这个游戏原创的，乐器采样来自可自由使用的音色库。
 - 打包进来的开源代码和它们的许可：[licenses.txt](licenses.txt)。
 - 标志里的字：Noto Serif SC、Noto Sans SC，SIL OFL 1.1。富维耶山的轮廓照这张照片描的：[「Lyon, vue depuis la Place Bellecour」](https://commons.wikimedia.org/wiki/File:Lyon,_vue_depuis_la_Place_Bellecour_-_panoramio.jpg)，Kobzarius，Wikimedia Commons，[CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)。
 - 飞机按公开的真实尺寸重新建模。故事、中队、公司和人物都是虚构的，和任何厂商、军队无关。

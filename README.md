@@ -20,4 +20,6 @@
 - 最终对决那首配乐取自一段视频，版权归原作者；其余配乐是这个游戏原创的，乐器采样来自可自由使用的音色库。
 - 打包进来的开源代码和它们的许可：[licenses.txt](licenses.txt)。
 - 标志里的字：Noto Serif SC、Noto Sans SC，SIL OFL 1.1。富维耶山的轮廓照这张照片描的：[「Lyon, vue depuis la Place Bellecour」](https://commons.wikimedia.org/wiki/File:Lyon,_vue_depuis_la_Place_Bellecour_-_panoramio.jpg)，Kobzarius，Wikimedia Commons，[CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)。
-- 飞机按公开的真实尺寸重新建模。故事、中队、公司和人物都是虚构的，和任何厂商、军队无关。
+- 第 2 关的导弹发射车：[Desert SCUD Missile Launcher](https://sketchfab.com/3d-models/fe6d547e73694367ab47f663413dd5d1)，作者 JacobGroneman（Sketchfab），[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。照真车 9P117 的公开尺寸修正了比例，重新涂装，减了面。
+- 第 5 关的救护直升机：[EC 135](https://sketchfab.com/3d-models/ec30f802c6ac43a8843948fbadb674d2)，作者 GRIP420（Sketchfab），[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。去掉了原来的机构名和标志，重新涂装，减了面。
+- 其余飞机按公开的真实尺寸重新建模。故事、中队、公司和人物都是虚构的，和任何厂商、军队无关。

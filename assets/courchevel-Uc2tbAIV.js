@@ -1,4 +1,4 @@
-import{$r as e,A as t,Hn as n,L as r,Ln as i,Lt as a,Qi as o,Rn as s,an as c,ar as l,fa as u,ft as d,in as f,j as p,qt as m,ro as h}from"./three.core-DYovrwfO.js";import{f as g,g as _,n as v,r as y,s as b,u as x}from"./png-BnnjC7UN.js";import{t as S}from"./def-B157UcnH.js";var C=`
+import{$r as e,A as t,Hn as n,L as r,Ln as i,Lt as a,Qi as o,Rn as s,an as c,ar as l,fa as u,ft as d,in as f,j as p,qt as m,ro as h}from"./three.core-DYovrwfO.js";import{f as g,g as _,n as v,r as y,s as b,u as x}from"./png-BnnjC7UN.js";import{t as S}from"./def-D1Cm9WiS.js";var C=`
 uniform vec3 uSnowLit;
 /** The sun on what stands on the map. A texel of the shadow map is a metre or two, and a roof that leans from the sun would shade itself in
  *  stripes: it asks further towards the sun, by what two and a half texels are deep on its slope. */

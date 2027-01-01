@@ -1,13 +1,21 @@
-import{$r as e,A as t,Dr as n,Gt as r,Rn as i,Yt as a,ar as o,do as s,ea as c,io as l,ir as u,j as d,no as f,ro as p,ta as m}from"./three.core-DYovrwfO.js";var h=e=>({value:e}),g={uTime:h(0),uCam:h(new p),uSunDir:h(new p(0,1,0)),uSunCol:h(new p(1,1,1)),tSky:h(null),uHaze:h(4e-5),uFog:h(0),uNight:h(0),uGlow:h(new p),uAmb:h(Array.from({length:6},()=>new p(.2,.25,.35))),tShadow:h(null),uShadowMat:h(new u),tShadowFar:h(null),uShadowFarMat:h(new u),tShadowJet:h(null),uShadowJetMat:h(new u),uJetShadow:h(0),tTower:h(null),uTowerMat:h(new u),uTowerK:h(new l),uShadowTexel:h(new p(1/4096,1/2048,0)),tLamp:h(null),uLampK:h(1/16384),uCloudY:h(1700),uUnder:h(new p(190,1/8192,1/16384)),uUnderC:h(new p(.09,.1,.07)),uLampOn:h(0),uDark:h(new f(0,-2e3)),uCandle:h(0),uBoomP:h(new p),uBoomC:h(new p),tCloudMap:h(null),uCloudShade:h(0),uCloudT:h(.5),uDrift:h(new f),tCloudC:h(null),tCloudZ:h(null),uCloudOn:h(0),uOver:h(0),uVeil:h(0),uWet:h(0),uSnow:h(0),uRain:h(0),uFine:h(1),tDepth:h(null),tSolid:h(null),uProj:h(new p(1,1e5,0)),uRes:h(new f(1,1)),uRush:h(0)};function _(e){let{vs:t,fs:n,uniforms:i,...a}=e;return new m({glslVersion:r,uniforms:{...g,...i},vertexShader:`precision highp float; precision highp int;
+import{$r as e,A as t,Dr as n,Gt as r,Rn as i,Yt as a,ar as o,do as s,ea as c,io as l,ir as u,j as d,no as f,ro as p,ta as m}from"./three.core-DYovrwfO.js";var h=e=>({value:e}),g={uTime:h(0),uCam:h(new p),uSunDir:h(new p(0,1,0)),uSunCol:h(new p(1,1,1)),tSky:h(null),uHaze:h(4e-5),uFog:h(0),uNight:h(0),uGlow:h(new p),uAmb:h(Array.from({length:6},()=>new p(.2,.25,.35))),tShadow:h(null),uShadowMat:h(new u),tShadowFar:h(null),uShadowFarMat:h(new u),tShadowJet:h(null),uShadowJetMat:h(new u),uJetShadow:h(0),tTower:h(null),uTowerMat:h(new u),uTowerK:h(new l),uShadowTexel:h(new p(1/4096,1/2048,0)),tLamp:h(null),uLampK:h(1/16384),uCloudY:h(1700),uUnder:h(new p(190,1/8192,1/16384)),uUnderC:h(new p(.09,.1,.07)),uLampOn:h(0),uDark:h(new f(0,-2e3)),uCandle:h(0),uBoomP:h(new p),uBoomC:h(new p),tCloudMap:h(null),uCloudShade:h(0),uCloudT:h(.5),uDrift:h(new f),tCloudC:h(null),tCloudZ:h(null),uCloudOn:h(0),uOver:h(0),uVeil:h(0),uWet:h(0),uSnow:h(0),uRain:h(0),uFine:h(1),tDepth:h(null),tSolid:h(null),uProj:h(new p(1,1e5,0)),uRes:h(new f(1,1)),uRush:h(0)},_=e=>/\bout vec4 o;/.test(e)?`#if defined(ALPHA_TO_COVERAGE) && defined(NO_COVER)
+#define main main0
+#endif
+`+e+`
+#if defined(ALPHA_TO_COVERAGE) && defined(NO_COVER)
+#undef main
+void main(){ main0(); if(o.a<.5) discard; }
+#endif
+`:e,v=!1,y=new Set,b=e=>{let t=e,n=v&&e.alphaToCoverage;return!!t.defines?.NO_COVER!==n&&(t.defines??={},n?t.defines.NO_COVER=1:delete t.defines.NO_COVER,!0)},x=e=>{y.has(e)||(y.add(e),e.addEventListener(`dispose`,()=>y.delete(e)))},S=()=>v,C=e=>{e.fragmentShader?.includes(`NO_COVER`)&&(x(e),b(e)&&(e.needsUpdate=!0))};function w(e){v=e;for(let e of y)b(e)&&(e.needsUpdate=!0)}function T(e){let{vs:t,fs:n,uniforms:i,...a}=e,o=new m({glslVersion:r,uniforms:{...g,...i},vertexShader:`precision highp float; precision highp int;
 `+t,fragmentShader:`precision highp float; precision highp int; precision highp sampler2DShadow;
-`+n,...a})}function v(...e){for(let t of e)t.onUpload(()=>{t.array=new t.array.constructor(0)})}var y=new d;y.setAttribute(`position`,new t(new Float32Array(9),3)),y.setDrawRange(0,3);var b=new o(y);b.frustumCulled=!1;var x=new c;x.add(b);var S=new n(-1,1,1,-1,0,1),C={alphaToCoverage:!0,blending:5,blendSrc:201,blendDst:200,blendSrcAlpha:200,blendDstAlpha:201};function w(e,t,n,r=0){b.material=t,e.setRenderTarget(n,r),e.render(x,S)}var T=(t,n,r={})=>new s(t,n,{type:a,format:e,minFilter:i,magFilter:i,depthBuffer:!1,generateMipmaps:!1,...r}),E=e=>{let t=String(+e.toFixed(5));return/[.e]/.test(t)||(t+=`.`),t.replace(/^(-?)0\.(?=\d)/,`$1.`)},D=`
+`+_(n),...a,...v&&a.alphaToCoverage?{defines:{...a.defines,NO_COVER:1}}:{}});return a.alphaToCoverage&&o.fragmentShader.includes(`NO_COVER`)&&x(o),o}function E(...e){for(let t of e)t.onUpload(()=>{t.array=new t.array.constructor(0)})}var D=new d;D.setAttribute(`position`,new t(new Float32Array(9),3)),D.setDrawRange(0,3);var O=new o(D);O.frustumCulled=!1;var k=new c;k.add(O);var A=new n(-1,1,1,-1,0,1),j={alphaToCoverage:!0,blending:5,blendSrc:201,blendDst:200,blendSrcAlpha:200,blendDstAlpha:201};function M(e,t,n,r=0){O.material=t,e.setRenderTarget(n,r),e.render(k,A)}var N=(t,n,r={})=>new s(t,n,{type:a,format:e,minFilter:i,magFilter:i,depthBuffer:!1,generateMipmaps:!1,...r}),P=e=>{let t=String(+e.toFixed(5));return/[.e]/.test(t)||(t+=`.`),t.replace(/^(-?)0\.(?=\d)/,`$1.`)},F=`
 float hash12(vec2 p){ vec3 q=fract(vec3(p.xyx)*.1031); q+=dot(q,q.yzx+33.33); return fract((q.x+q.y)*q.z); }
 float hash11(float p){ p=fract(p*.1031); p*=p+33.33; p*=p+p; return fract(p); }
 vec2 hash22(vec2 p){ vec3 q=fract(vec3(p.xyx)*vec3(.1031,.1030,.0973)); q+=dot(q,q.yzx+33.33); return fract((q.xx+q.yz)*q.zy); }
 float vnoise(vec2 p){ vec2 i=floor(p),f=fract(p); f=f*f*(3.-2.*f);
   return mix(mix(hash12(i),hash12(i+vec2(1,0)),f.x),mix(hash12(i+vec2(0,1)),hash12(i+vec2(1,1)),f.x),f.y); }
 float ign(vec2 p){ return fract(52.9829189*fract(dot(p,vec2(.06711056,.00583715)))); }
-`,O=`
+`,I=`
 const float PI=3.14159265359, Rg=6360., Rt=6460.;
 uniform float uMie;
 const vec3 bR=vec3(5.802,13.558,33.1)*1e-3, bO=vec3(.650,1.881,.085)*1e-3;
@@ -18,7 +26,7 @@ void medium(float h,out vec3 sR,out float sM,out vec3 ext){
 float raySphere(vec3 o,vec3 d,float R){ float b=dot(o,d),c=dot(o,o)-R*R,q=b*b-c; if(q<0.) return -1.; q=sqrt(q); float t=-b-q; if(t>0.) return t; t=-b+q; return t>0.?t:-1.; }
 vec2 transUV(float r,float mu){ float H=sqrt(Rt*Rt-Rg*Rg),rho=sqrt(max(0.,r*r-Rg*Rg));
   float d=max(0.,-r*mu+sqrt(max(r*r*(mu*mu-1.)+Rt*Rt,0.))); float a=Rt-r,b=rho+H; return vec2((d-a)/(b-a),rho/H); }
-`,k=`
+`,L=`
 uniform sampler2D tSky; uniform vec3 uSunDir, uSunCol, uCam; uniform float uHaze, uFog, uNight, uTime; uniform vec3 uGlow;
 #ifdef DRY
 const float uOver=0.,uVeil=0.;
@@ -43,7 +51,7 @@ vec3 hazeGlow(vec3 p){ float h=p.y; if(uOver>0.) h=mix(h,mix(uCam.y,h,min(1.,1./
 vec3 hazeLit(vec3 L,vec3 T){ if(uVeil>0.) L*=1.-uVeil*T.g; return L; }
 vec3 aerial(vec3 col,vec3 p){ vec3 id; vec3 T=airT(p,id); vec3 L=hazeLit(skyLut(id),T);
   L+=hazeGlow(p); return col*T+L*(1.-T); }
-`,A=D+k+`
+`,R=F+L+`
 uniform highp sampler2DShadow tShadow, tShadowFar, tShadowJet; uniform mat4 uShadowMat, uShadowFarMat, uShadowJetMat;
 uniform vec3 uAmb[6]; uniform sampler2D tLamp, tCloudMap; uniform vec2 uDark; uniform vec3 uBoomP, uBoomC; uniform vec2 uDrift; uniform float uLampOn, uCloudShade, uCloudT, uJetShadow, uLampK, uCloudY; uniform vec3 uShadowTexel;
 float shTap(highp sampler2DShadow t,vec3 c,vec2 px){ float s=0.;
@@ -104,10 +112,10 @@ const vec3 SNOW=vec3(.76,.79,.84);
 float lies(vec3 n,float k,float y){ return smoothstep(.40,.78,n.y+(k-.5)*.30)*mix(.80+.2*k,1.,smoothstep(175.,300.,y)); }
 /** Snow left on a main road, x metres in from its edge: pushed to the sides, black and wet where it is driven on, slush here and there (k: noise 0…1). */
 float ploughed(float x,float k){ return clamp(mix(.4+.8*k,.02+.18*smoothstep(.55,.95,k),smoothstep(.2,2.,x)),0.,1.); }
-`,j=`
+`,z=`
 out vec2 vUv; void main(){ vec2 p=vec2(gl_VertexID==1?3.:-1.,gl_VertexID==2?3.:-1.); vUv=p*.5+.5; gl_Position=vec4(p,0.,1.); }
-`,M=`
+`,B=`
 uniform highp sampler2D tDepth; uniform vec3 uProj; uniform vec2 uRes;
 float linDepth(float d){ float n=uProj.x,f=uProj.y; return uProj.z>.5? n*f/(n+d*(f-n)) : n*f/(f-d*(f-n)); }
 float sceneZ(vec2 uv){ return linDepth(texture(tDepth,uv).r); }
-`;async function N(e){let t=new DataView(e),n=[],r=8,i=0,a=0,o=3;for(;r<e.byteLength;){let s=t.getUint32(r),c=t.getUint32(r+4);if(c===0x49484452){i=t.getUint32(r+8),a=t.getUint32(r+12);let e=t.getUint8(r+17);if(o=e===0?1:e===2?3:0,!o||t.getUint8(r+16)!==8||t.getUint8(r+20))throw Error(`unsupported png`)}else c===0x49444154&&n.push(new Uint8Array(e,r+8,s));r+=12+s}let s=new Uint8Array(await new Response(new Blob(n).stream().pipeThrough(new DecompressionStream(`deflate`))).arrayBuffer()),c=i*o,l=new Uint8Array(c*a);for(let e=0,t=0;e<a;e++){let n=s[t++],r=e*c,i=r-c;for(let a=0;a<c;a++,t++){let c=a>=o?l[r+a-o]:0,u=e?l[i+a]:0,d=s[t];if(n===1)d+=c;else if(n===2)d+=u;else if(n===3)d+=c+u>>1;else if(n===4){let t=a>=o&&e?l[i+a-o]:0,n=c+u-t,r=Math.abs(n-c),s=Math.abs(n-u),f=Math.abs(n-t);d+=r<=s&&r<=f?c:s<=f?u:t}l[r+a]=d}}return{w:i,h:a,c:o,data:l}}async function P(e){let{data:t}=await N(e),n=t[0]|t[1]<<8|t[2]<<16|t[3]<<24;return t.slice(4,4+n)}var F=class{b;p=0;constructor(e){this.b=e}u8(e){let t=this.b.subarray(this.p,this.p+e);return this.p+=e,t}wide(e){let t=this.u8(e),n=this.u8(e),r=new Uint16Array(e);for(let i=0;i<e;i++)r[i]=t[i]|n[i]<<8;return r}u16(e){return this.wide(e)}i16(e){return new Int16Array(this.wide(e).buffer)}};export{M as a,D as c,C as d,g as f,_ as g,w as h,O as i,k as l,v as m,N as n,j as o,T as p,P as r,A as s,F as t,E as u};
+`;async function V(e){let t=new DataView(e),n=[],r=8,i=0,a=0,o=3;for(;r<e.byteLength;){let s=t.getUint32(r),c=t.getUint32(r+4);if(c===0x49484452){i=t.getUint32(r+8),a=t.getUint32(r+12);let e=t.getUint8(r+17);if(o=e===0?1:e===2?3:0,!o||t.getUint8(r+16)!==8||t.getUint8(r+20))throw Error(`unsupported png`)}else c===0x49444154&&n.push(new Uint8Array(e,r+8,s));r+=12+s}let s=new Uint8Array(await new Response(new Blob(n).stream().pipeThrough(new DecompressionStream(`deflate`))).arrayBuffer()),c=i*o,l=new Uint8Array(c*a);for(let e=0,t=0;e<a;e++){let n=s[t++],r=e*c,i=r-c;for(let a=0;a<c;a++,t++){let c=a>=o?l[r+a-o]:0,u=e?l[i+a]:0,d=s[t];if(n===1)d+=c;else if(n===2)d+=u;else if(n===3)d+=c+u>>1;else if(n===4){let t=a>=o&&e?l[i+a-o]:0,n=c+u-t,r=Math.abs(n-c),s=Math.abs(n-u),f=Math.abs(n-t);d+=r<=s&&r<=f?c:s<=f?u:t}l[r+a]=d}}return{w:i,h:a,c:o,data:l}}async function H(e){let{data:t}=await V(e),n=t[0]|t[1]<<8|t[2]<<16|t[3]<<24;return t.slice(4,4+n)}var U=class{b;p=0;constructor(e){this.b=e}u8(e){let t=this.b.subarray(this.p,this.p+e);return this.p+=e,t}wide(e){let t=this.u8(e),n=this.u8(e),r=new Uint16Array(e);for(let i=0;i<e;i++)r[i]=t[i]|n[i]<<8;return r}u16(e){return this.wide(e)}i16(e){return new Int16Array(this.wide(e).buffer)}};export{w as _,B as a,F as c,j as d,g as f,E as g,N as h,I as i,L as l,S as m,V as n,z as o,C as p,H as r,R as s,U as t,P as u,M as v,T as y};
